@@ -1,0 +1,2 @@
+SUCCESS           # after GT4500,3,0.0,3,0.0
+SUCCESS      # TORPEDO,ALL succeeds (no failure, ammo available)

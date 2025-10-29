@@ -1,0 +1,2 @@
+SUCCESS           # after GT4500,2,1.0,2,0.0
+FAIL      # SINGLE succeeds by falling back to secondary when primary fails

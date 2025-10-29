@@ -1,0 +1,3 @@
+# We want coverage but won’t assert help text here
+HELP
+EXIT

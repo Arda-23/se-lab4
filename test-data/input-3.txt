@@ -1,0 +1,6 @@
+# Initialize with 1 in primary, 0 in secondary, no failure
+GT4500,1,0.0,0,0.0
+# First SINGLE should succeed, second should fail due to no ammo
+TORPEDO,SINGLE
+TORPEDO,SINGLE
+EXIT
