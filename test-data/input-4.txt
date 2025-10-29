@@ -1,0 +1,5 @@
+# Primary guaranteed to fail, secondary never fails; behavior depends on your fallback logic
+GT4500,2,1.0,2,0.0
+# Try SINGLE; result depends on whether the ship falls back to secondary when primary fails
+TORPEDO,SINGLE
+EXIT

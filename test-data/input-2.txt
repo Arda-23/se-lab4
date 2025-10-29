@@ -1,0 +1,5 @@
+# Initialize with 3 + 3 torpedoes, no failure
+GT4500,3,0.0,3,0.0
+# Fire ALL (should succeed deterministically)
+TORPEDO,ALL
+EXIT
